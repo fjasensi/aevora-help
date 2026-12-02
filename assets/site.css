@@ -1,0 +1,33 @@
+:root {
+    color-scheme: dark;
+    background: #19151f;
+    color: #faf4e9;
+    font: 1rem/1.65 system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    --muted: #d3cad9;
+    --mint: #a7ded0;
+    --line: #524257;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 86% 0%, #332137, transparent 48rem); }
+a { color: var(--mint); text-underline-offset: .22em; }
+a:hover { color: #d6fff5; }
+a:focus-visible { outline: 2px solid #f4bb98; outline-offset: 5px; }
+.frame { max-width: 54rem; width: min(91%, 54rem); margin-inline: auto; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; padding: 1.4rem 0; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; gap: .75rem; align-items: center; color: inherit; text-decoration: none; font-weight: 720; font-size: 1.15rem; }
+.brand img { width: 2.45rem; height: 2.45rem; border-radius: .6rem; }
+nav { display: flex; flex-wrap: wrap; gap: .55rem 1.15rem; }
+nav a { font-size: .94rem; }
+nav a[aria-current="page"] { color: #fff5eb; font-weight: 650; }
+main { max-width: 42rem; padding-block: clamp(2.6rem, 8vw, 5rem); }
+h1 { margin: 0 0 .85rem; line-height: 1.06; font-size: clamp(2.5rem, 7vw, 4.7rem); letter-spacing: -.052em; }
+h2 { margin: 0 0 .44rem; line-height: 1.25; font-size: 1.24rem; letter-spacing: -.01em; }
+p { max-width: 68ch; margin: 0 0 1rem; color: var(--muted); }
+.lead { font-size: clamp(1.05rem, 2.5vw, 1.23rem); max-width: 45ch; margin-block-end: 2rem; }
+.section { border-block-start: 1px solid var(--line); padding-block: 1.35rem 1.2rem; }
+.section p:last-child { margin-bottom: 0; }
+.contact { padding: 1.45rem; margin-block: 2rem; border: 1px solid #6f5271; border-radius: .9rem; background: #2d2433; }
+.action { display: inline-block; font-weight: 700; background: #a7ded0; color: #1b2926; border-radius: .48rem; padding: .68rem .95rem; text-decoration: none; }
+.action:hover { background: #d6fff5; color: #14211e; }
+footer { border-top: 1px solid var(--line); font-size: .9rem; padding-block: 1.4rem; }
+@media (max-width: 420px) { header { align-items: flex-start; flex-direction: column; } main { padding-top: 2.5rem; } }
